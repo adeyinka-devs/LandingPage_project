@@ -26,6 +26,7 @@
   top: 0;
   background-color: white;
   margin: 0 5px 0 0;
+  z-index: 1000;
 }
 section, #call-to-action, #why-choose-us, #products-feature {
   scroll-margin-top: 200px;
@@ -123,6 +124,8 @@ video {
   width: 80vw;
   height: 40vh;
   margin-bottom: 40px;
+ position: relative;
+ z-index: -1;
 }
 
 #products-feature {
